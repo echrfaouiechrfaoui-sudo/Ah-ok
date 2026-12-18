@@ -5,7 +5,7 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
 
     <application
-        android:label="ah ok"
+        android:label="p2077king"
         android:allowBackup="false"
         android:extractNativeLibs="true">
         <activity android:name=".MainActivity" android:exported="true">

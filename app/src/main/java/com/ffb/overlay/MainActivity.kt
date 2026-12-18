@@ -23,7 +23,7 @@ class MainActivity : Activity() {
         }
 
         ll.addView(TextView(this).apply {
-            text = "ah ok"; textSize = 30f; setTextColor(Color.WHITE)
+            text = "p2077king"; textSize = 30f; setTextColor(Color.WHITE)
         })
 
         status = TextView(this).apply {
