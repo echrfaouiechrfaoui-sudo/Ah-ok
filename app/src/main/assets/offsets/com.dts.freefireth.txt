@@ -1,0 +1,14 @@
+# fill from Il2CppDumper (dump.cs) — hex RVAs
+gm_static=0x0
+gm_local_player=0x0
+gm_player_list=0x0
+gm_camera=0x0
+player_char=0x0
+char_transform=0x0
+char_health=0x0
+char_name=0x0
+char_velocity=0x0
+cam_vp=0x0
+cam_transform=0x0
+cam_rotation=0x0
+transform_pos=0x8C
